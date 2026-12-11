@@ -36,9 +36,9 @@
   "dependencies": {
     "broccoli-imagemin": "^2.0.1",
     "ember-cli-babel": "^7.1.2",
-    "imagemin-gifsicle": "https://github.com/andygoalkeeper/imagemin-gifsicle#80f7363b6ab9f35b0647c75c0458707049f9e02b",
-    "imagemin-jpegtran": "https://github.com/andygoalkeeper/imagemin-jpegtran#463668162c163a9c623ee50b2c37bc1d277c1831",
-    "imagemin-optipng": "https://github.com/andygoalkeeper/imagemin-optipng#2e3a3cd746abd05687aa5bb87e739f0384018c91",
+    "imagemin-gifsicle": "https://github.com/andygoalkeeper/imagemin-gifsicle#64b9b4b8c801842e63fd2e700e6e1ebebca19615",
+    "imagemin-jpegtran": "https://github.com/andygoalkeeper/imagemin-jpegtran#668ddd216f197508680296e67798dad4cd7caf55",
+    "imagemin-optipng": "https://github.com/andygoalkeeper/imagemin-optipng#92bd6ed6892af90d44041f7dbe4e5ef3368542ac",
     "imagemin-svgo": "^7.0.0"
   },
   "devDependencies": {
